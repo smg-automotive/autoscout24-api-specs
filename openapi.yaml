@@ -7086,9 +7086,9 @@ components:
         price:
           type: number
           format: double
-          minimum: 0.1
+          minimum: 100.0
           maximum: 9999999.0
-          description: Vehicle price in currency units.
+          description: Vehicle asking price in CHF. The minimum is CHF 100 inclusive.
           example: 35000.00
         racingVehicle:
           description: Flag indicating if a vehicle is a racing vehicle.
